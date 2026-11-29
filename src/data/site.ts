@@ -1,0 +1,245 @@
+export const siteConfig = {
+  name: 'Sebastián Díaz',
+  title: 'Desarrollador Full Stack Freelance',
+  titleEn: 'Full Stack Freelance Developer',
+  description: 'Desarrollo landing pages, sitios corporativos y tiendas online desde $200 USD. Código a medida, entregas puntuales y soporte continuo. Cotiza gratis.',
+  descriptionEn: 'I build landing pages, corporate sites, and online stores from $200 USD. Custom code, on-time delivery, and ongoing support. Get a free quote.',
+  url: 'https://sebastiandiaz.dev',
+  ogImage: '/images/og-image.jpg',
+  author: 'Sebastián Díaz',
+  location: 'Mérida, Venezuela',
+  email: 'sebasweb2000@gmail.com',
+  whatsapp: '+58 412 0169581',
+  whatsappLink: 'https://wa.me/584120169581',
+  linkedin: 'https://linkedin.com/in/sebastiandiaz',
+  github: 'https://github.com/sebasdiazram',
+  twitter: 'https://twitter.com/sebasdiazram',
+  yearsExperience: 3,
+  projectsDelivered: 100,
+  uptime: '99.9%',
+  responseTime: '24h',
+  logo: 'SD',
+  tagline: 'Desarrollador Full Stack Freelance',
+  taglineEn: 'Full Stack Freelance Developer',
+  builtWith: 'Hecho con Next.js por SD',
+  builtWithEn: 'Built with Next.js by SD',
+  stats: {
+    experience: '3+',
+    projects: '100+',
+    uptime: '99.9%',
+    response: '24h',
+  },
+  skills: [
+    'React', 'Next.js', 'TypeScript', 'Node.js', 'PHP', 'Laravel',
+    'Python', 'Django', 'PostgreSQL', 'MySQL', 'Docker', 'AWS',
+    'CI/CD', 'Git', 'Tailwind CSS', 'Framer Motion', 'Prisma',
+    'Redis', 'GraphQL', 'REST APIs', 'Sanity CMS', 'Payload CMS',
+  ],
+  education: [
+    {
+      degree: 'Ingeniería en Sistemas',
+      institution: 'Universidad de los Andes (ULA)',
+      year: 2024,
+      location: 'Mérida, Venezuela',
+    },
+    {
+      degree: 'Full Stack Developer',
+      institution: 'Academlo',
+      year: 2023,
+      location: 'Online',
+    },
+  ],
+  languages: [
+    { code: 'es', name: 'Español', native: true },
+    { code: 'en', name: 'English', level: 'B2' },
+  ],
+  navigation: [
+    { href: '#services', label: 'Servicios', labelEn: 'Services' },
+    { href: '#packages', label: 'Paquetes', labelEn: 'Packages' },
+    { href: '#process', label: 'Proceso', labelEn: 'Process' },
+    { href: '#portfolio', label: 'Portafolio', labelEn: 'Portfolio' },
+    { href: '#about', label: 'Sobre mí', labelEn: 'About' },
+    { href: '#faq', label: 'FAQ', labelEn: 'FAQ' },
+    { href: '#contact', label: 'Contacto', labelEn: 'Contact' },
+  ],
+  ctaText: 'Cotizar gratis',
+  ctaTextEn: 'Get Free Quote',
+  whatsappCtaText: 'Escríbeme por WhatsApp',
+  whatsappCtaTextEn: 'Message me on WhatsApp',
+};
+
+export const metadata = {
+  title: {
+    default: 'Sebastián Díaz | Desarrollador Full Stack Freelance — Webs y tiendas online',
+    template: '%s | Sebastián Díaz',
+  },
+  description: 'Desarrollo landing pages, sitios corporativos y tiendas online desde $200 USD. Código a medida, entregas puntuales y soporte continuo. Cotiza gratis.',
+  keywords: [
+    'desarrollador full stack freelance',
+    'desarrollo web venezuela',
+    'tienda online precio',
+    'landing page freelance',
+    'sitio corporativo a medida',
+    'desarrollador react venezuela',
+    'desarrollador laravel venezuela',
+    'freelance web developer latin america',
+    'full stack developer for hire',
+  ],
+  authors: [{ name: 'Sebastián Díaz', url: 'https://sebastiandiaz.dev' }],
+  creator: 'Sebastián Díaz',
+  publisher: 'Sebastián Díaz',
+  robots: 'index, follow',
+  openGraph: {
+    type: 'website',
+    locale: 'es_VE',
+    url: 'https://sebastiandiaz.dev',
+    siteName: 'Sebastián Díaz | Full Stack Developer',
+    title: 'Sebastián Díaz | Desarrollador Full Stack Freelance',
+    description: 'Desarrollo landing pages, sitios corporativos y tiendas online desde $200 USD. Código a medida, entregas puntuales y soporte continuo.',
+    images: [
+      {
+        url: '/images/og-image.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'Sebastián Díaz - Full Stack Developer Portfolio',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Sebastián Díaz | Full Stack Freelance Developer',
+    description: 'Desarrollo landing pages, sitios corporativos y tiendas online desde $200 USD. Código a medida, entregas puntuales y soporte continuo.',
+    images: ['/images/og-image.jpg'],
+    creator: '@sebasdiazram',
+  },
+  verification: {
+    google: 'google-site-verification-code',
+  },
+};
+
+export const jsonLd = {
+  person: {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    name: 'Sebastián Díaz',
+    url: 'https://sebastiandiaz.dev',
+    image: 'https://sebastiandiaz.dev/images/sebastian-diaz.jpg',
+    sameAs: [
+      'https://linkedin.com/in/sebastiandiaz',
+      'https://github.com/sebasdiazram',
+      'https://twitter.com/sebasdiazram',
+    ],
+    jobTitle: 'Full Stack Developer',
+    worksFor: {
+      '@type': 'Organization',
+      name: 'Freelance',
+    },
+    knowsAbout: [
+      'React', 'Next.js', 'TypeScript', 'Node.js', 'PHP', 'Laravel',
+      'Python', 'Django', 'PostgreSQL', 'MySQL', 'Docker', 'AWS',
+    ],
+    email: 'mailto:sebasweb2000@gmail.com',
+    telephone: '+58-412-0169581',
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'Mérida',
+      addressCountry: 'VE',
+    },
+  },
+  services: [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Service',
+      name: 'Landing Page Development',
+      description: 'Custom high-converting landing pages with SEO optimization',
+      provider: {
+        '@type': 'Person',
+        name: 'Sebastián Díaz',
+      },
+      areaServed: 'Worldwide',
+      priceRange: '$200-$500',
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Service',
+      name: 'Corporate Website Development',
+      description: 'Custom corporate websites with CMS, blog, and SEO',
+      provider: {
+        '@type': 'Person',
+        name: 'Sebastián Díaz',
+      },
+      areaServed: 'Worldwide',
+      priceRange: '$400-$800',
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Service',
+      name: 'E-commerce Development',
+      description: 'Full-featured online stores with multiple payment gateways',
+      provider: {
+        '@type': 'Person',
+        name: 'Sebastián Díaz',
+      },
+      areaServed: 'Worldwide',
+      priceRange: '$700-$2000',
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Service',
+      name: 'Custom Software Development',
+      description: 'Tailored systems: inventory, logistics, dashboards, APIs',
+      provider: {
+        '@type': 'Person',
+        name: 'Sebastián Díaz',
+      },
+      areaServed: 'Worldwide',
+      priceRange: 'Custom',
+    },
+  ],
+  faqPage: {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: '¿Cuánto cuesta un proyecto?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Mis paquetes inician en $200 USD para una Landing Page, $400 USD para un Sitio Corporativo, y $700 USD para una Tienda Online. Sistemas a medida se cotizan según alcance.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: '¿Cuánto tarda en entregarse?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Landing Page: 5–7 días. Sitio Corporativo: 2–3 semanas. Tienda Online: 4–6 semanas. Sistemas a medida: según complejidad.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: '¿Cómo se paga?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Acepto Zelle, USDT, PayPal y bolívares a tasa BCV. 50% anticipo, 50% contra entrega.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: '¿Incluye mantenimiento?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: '30 días de soporte gratis post-lanzamiento. Planes de mantenimiento desde $40 USD/mes.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: '¿Trabajas con clientes fuera de Venezuela?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Sí, 100% remoto. He trabajado con clientes en España, EE. UU., Colombia, México, Argentina y Chile.',
+        },
+      },
+    ],
+  },
+};

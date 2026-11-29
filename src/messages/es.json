@@ -1,0 +1,232 @@
+{
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "retry": "Reintentar",
+    "close": "Cerrar",
+    "readMore": "Leer más",
+    "viewProject": "Ver proyecto",
+    "getQuote": "Cotizar gratis",
+    "whatsapp": "Escríbeme por WhatsApp",
+    "send": "Enviar",
+    "sending": "Enviando...",
+    "success": "¡Enviado!",
+    "successMessage": "Gracias por tu mensaje. Te responderé en menos de 24h.",
+    "errorMessage": "Hubo un error. Intenta de nuevo o escríbeme directo por WhatsApp.",
+    "required": "Campo requerido",
+    "invalidEmail": "Email inválido",
+    "invalidPhone": "Teléfono inválido"
+  },
+  "header": {
+    "logo": "SD",
+    "nav": {
+      "services": "Servicios",
+      "packages": "Paquetes",
+      "process": "Proceso",
+      "portfolio": "Portafolio",
+      "about": "Sobre mí",
+      "faq": "FAQ",
+      "contact": "Contacto"
+    },
+    "cta": "Cotizar gratis",
+    "language": "Idioma",
+    "theme": "Tema"
+  },
+  "hero": {
+    "badge": "Disponible para nuevos proyectos",
+    "title": "Desarrollo la web que tu negocio necesita para vender más",
+    "subtitle": "Landing pages, sitios corporativos y tiendas online a medida. Código limpio, entregas puntuales, soporte real. Desde $200 USD.",
+    "ctaPrimary": "Ver paquetes y precios",
+    "ctaSecondary": "Escríbeme por WhatsApp",
+    "stats": {
+      "experience": "Años de experiencia",
+      "projects": "Funcionalidades entregadas",
+      "uptime": "Uptime en producción",
+      "response": "Tiempo de respuesta"
+    },
+    "techBadges": ["React", "Node.js", "Laravel", "TypeScript", "PostgreSQL", "AWS"]
+  },
+  "trustBar": {
+    "title": "Tecnologías que domino",
+    "items": [
+      "React", "Next.js", "TypeScript", "Node.js", "Laravel", "PHP",
+      "Python", "Django", "PostgreSQL", "MySQL", "Docker", "AWS",
+      "GitHub Actions", "Tailwind CSS", "Framer Motion", "Prisma", "Redis"
+    ]
+  },
+  "services": {
+    "title": "Servicios",
+    "titleEn": "Services",
+    "subtitle": "Soluciones completas para tu presencia digital. Eligo el stack que mejor resuelva tu caso, no por preferencia personal.",
+    "subtitleEn": "Complete solutions for your digital presence. I choose the stack that best solves your case, not by personal preference.",
+    "viewAll": "Ver todos los servicios",
+    "viewAllEn": "View all services"
+  },
+  "packages": {
+    "title": "Paquetes y Precios",
+    "titleEn": "Packages & Pricing",
+    "subtitle": "Precios transparentes, sin sorpresas. Elige el que se ajuste a tu momento actual.",
+    "subtitleEn": "Transparent pricing, no surprises. Choose what fits your current stage.",
+    "popular": "Más popular",
+    "popularEn": "Most Popular",
+    "cta": "Cotizar este paquete",
+    "ctaEn": "Get a quote for this package",
+    "additional": {
+      "maintenance": "Mantenimiento mensual desde $40 USD",
+      "integrations": "Integraciones de pago desde $150 USD",
+      "paymentTerms": "Precios en USD. Pago 50% anticipo / 50% contra entrega.",
+      "paymentMethods": "Acepto Zelle, USDT, PayPal o bolívares a tasa BCV."
+    }
+  },
+  "process": {
+    "title": "Proceso de Trabajo",
+    "titleEn": "Work Process",
+    "subtitle": "Transparente, iterativo y sin sorpresas. Tú tienes el control en cada fase.",
+    "subtitleEn": "Transparent, iterative, no surprises. You stay in control at every phase."
+  },
+  "portfolio": {
+    "title": "Portafolio",
+    "titleEn": "Portfolio",
+    "subtitle": "Proyectos reales, resultados medibles. Filtra por tecnología o tipo de proyecto.",
+    "subtitleEn": "Real projects, measurable results. Filter by technology or project type.",
+    "filters": {
+      "all": "Todos",
+      "ecommerce": "E-commerce",
+      "webapp": "Aplicaciones Web",
+      "landing": "Landing Pages",
+      "api": "APIs / Backend",
+      "automation": "Automatización"
+    },
+    "filtersEn": {
+      "all": "All",
+      "ecommerce": "E-commerce",
+      "webapp": "Web Apps",
+      "landing": "Landing Pages",
+      "api": "APIs / Backend",
+      "automation": "Automation"
+    },
+    "liveDemo": "Demo en vivo",
+    "github": "Código en GitHub",
+    "technologies": "Tecnologías",
+    "client": "Cliente",
+    "year": "Año",
+    "challenge": "El reto",
+    "solution": "La solución",
+    "results": "Resultados"
+  },
+  "about": {
+    "title": "Sobre Mí",
+    "titleEn": "About Me",
+    "subtitle": "Desarrollador full stack con 3+ años construyendo productos digitales que generan valor real.",
+    "subtitleEn": "Full stack developer with 3+ years building digital products that generate real value.",
+    "bio": "Soy Sebastián Díaz, ingeniero en sistemas (ULA, 2024) y desarrollador full stack freelance desde Mérida, Venezuela. Me especializo en construir aplicaciones web completas: desde landing pages de alta conversión hasta sistemas complejos de inventario y logística para e-commerce.",
+    "bioEn": "I'm Sebastián Díaz, systems engineer (ULA, 2024) and full stack freelance developer based in Mérida, Venezuela. I specialize in building complete web applications: from high-converting landing pages to complex inventory and logistics systems for e-commerce.",
+    "focus": "Mi foco: código limpio, arquitectura escalable, entregas a tiempo y comunicación clara. No uso plantillas compradas ni page builders: todo a medida para tu caso.",
+    "focusEn": "My focus: clean code, scalable architecture, on-time delivery, and clear communication. No bought templates or page builders: everything custom for your case.",
+    "stack": "Stack Principal",
+    "education": "Educación y Certificaciones",
+    "location": "Mérida, Venezuela · GMT-4 · Disponible globalmente",
+    "locationEn": "Mérida, Venezuela · GMT-4 · Available globally"
+  },
+  "testimonials": {
+    "title": "Testimonios",
+    "titleEn": "Testimonials",
+    "subtitle": "Lo que dicen clientes con los que he trabajado.",
+    "subtitleEn": "What clients I've worked with have to say."
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "titleEn": "Frequently Asked Questions",
+    "subtitle": "Respuestas rápidas. Si no está aquí, escríbeme por WhatsApp.",
+    "subtitleEn": "Quick answers. If it's not here, message me on WhatsApp."
+  },
+  "contact": {
+    "title": "Contacto",
+    "titleEn": "Contact",
+    "subtitle": "Hablemos de tu proyecto. Respondo en < 24h.",
+    "subtitleEn": "Let's talk about your project. I reply in < 24h.",
+    "form": {
+      "name": "Nombre completo",
+      "namePlaceholder": "Tu nombre",
+      "email": "Email",
+      "emailPlaceholder": "tu@email.com",
+      "whatsapp": "WhatsApp (opcional)",
+      "whatsappPlaceholder": "+58 412 0000000",
+      "projectType": "Tipo de proyecto",
+      "projectTypePlaceholder": "Selecciona una opción",
+      "projectTypes": {
+        "landing": "Landing Page",
+        "corporate": "Sitio Corporativo",
+        "ecommerce": "Tienda Online",
+        "custom": "Sistema a Medida / API",
+        "maintenance": "Mantenimiento / Soporte",
+        "other": "Otro / No estoy seguro"
+      },
+      "budget": "Presupuesto estimado (USD)",
+      "budgetPlaceholder": "Selecciona un rango",
+      "budgetOptions": {
+        "under200": "< $200 USD",
+        "200-500": "$200 – $500 USD",
+        "500-1000": "$500 – $1,000 USD",
+        "1000-3000": "$1,000 – $3,000 USD",
+        "3000plus": "> $3,000 USD",
+        "notsure": "No lo sé aún"
+      },
+      "message": "Mensaje",
+      "messagePlaceholder": "Cuéntame brevemente qué necesitas, para quién es, y cualquier detalle relevante...",
+      "submit": "Enviar mensaje",
+      "submitting": "Enviando...",
+      "successTitle": "¡Mensaje enviado!",
+      "successText": "Te responderé a tu email o WhatsApp en menos de 24 horas.",
+      "errorTitle": "Error al enviar",
+      "errorText": "Intenta de nuevo o escríbeme directo por WhatsApp."
+    },
+    "info": {
+      "title": "Datos de contacto",
+      "email": "Email",
+      "whatsapp": "WhatsApp",
+      "location": "Ubicación",
+      "availability": "Disponibilidad",
+      "availabilityText": "Lunes a Viernes, 9am–6pm (GMT-4). Fines de semana solo urgencias."
+    },
+    "social": {
+      "title": "Redes profesionales",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "twitter": "Twitter/X"
+    }
+  },
+  "footer": {
+    "logo": "SD",
+    "tagline": "Desarrollador Full Stack Freelance",
+    "taglineEn": "Full Stack Freelance Developer",
+    "navigation": {
+      "services": "Servicios",
+      "packages": "Paquetes",
+      "process": "Proceso",
+      "portfolio": "Portafolio",
+      "about": "Sobre mí",
+      "faq": "FAQ",
+      "contact": "Contacto"
+    },
+    "social": {
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "twitter": "Twitter/X",
+      "whatsapp": "WhatsApp"
+    },
+    "contact": {
+      "email": "sebasweb2000@gmail.com",
+      "whatsapp": "+58 412 0169581"
+    },
+    "copyright": "© {year} Sebastián Díaz. Todos los derechos reservados.",
+    "copyrightEn": "© {year} Sebastián Díaz. All rights reserved.",
+    "builtWith": "Hecho con Next.js por SD",
+    "builtWithEn": "Built with Next.js by SD"
+  },
+  "seo": {
+    "title": "Sebastián Díaz | Desarrollador Full Stack Freelance — Webs y tiendas online",
+    "description": "Desarrollo landing pages, sitios corporativos y tiendas online desde $200 USD. Código a medida, entregas puntuales y soporte continuo. Cotiza gratis.",
+    "keywords": "desarrollador full stack freelance, desarrollo web venezuela, tienda online precio, landing page freelance, sitio corporativo a medida"
+  }
+}
