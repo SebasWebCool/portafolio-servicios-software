@@ -146,7 +146,7 @@ export function Hero() {
               <Card variant="glass" padding="none" className="relative overflow-hidden">
                 <div className="aspect-[4/3] relative bg-slate-900/50">
                   <div className="absolute inset-0 flex items-center justify-center">
-                    <img src="https://res.cloudinary.com/ddict5xw3/image/upload/v1795925479/Gemini_Generated_Image_rh9vy5rh9vy5rh9v_n4w9me.jpg" alt="Sebastián Díaz" className="w-full h-full object-cover" />
+                    <img src="https://res.cloudinary.com/ddict5xw3/image/upload/v1795925479/Gemini_Generated_Image_rh9vy5rh9vy5rh9v_n4w9me.jpg" alt="Sebastián Díaz" className="w-full h-full object-cover object-right"  />
                     {/* <div className="text-center p-8">
                       <div className="w-32 h-32 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-indigo-600 to-cyan-500 flex items-center justify-center shadow-2xl shadow-indigo-500/30">
                         <span className="text-4xl font-bold text-white">SD</span>

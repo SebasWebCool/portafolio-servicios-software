@@ -144,9 +144,7 @@ export function TrustBar() {
               )}
               style={{ minWidth: '80px' }}
             >
-              {techIcons[tech] || (
-                <span className="text-sm font-medium text-slate-300 dark:text-slate-700">{tech}</span>
-              )}
+              <span className="text-sm font-semibold text-slate-200 dark:text-slate-800">{tech}</span>
             </motion.div>
           ))}
         </div>
