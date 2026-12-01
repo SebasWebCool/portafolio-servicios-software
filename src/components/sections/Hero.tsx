@@ -101,8 +101,8 @@ export function Hero() {
 
             <p className="text-lg sm:text-xl text-slate-400 dark:text-slate-500 mb-8 max-w-xl mx-auto lg:mx-0 leading-relaxed">
               {locale === 'es'
-                ? 'Landing pages, sitios corporativos y tiendas online a medida. Código limpio, entregas puntuales, soporte real. Desde $200 USD.'
-                : 'Custom landing pages, corporate sites, and online stores. Clean code, on-time delivery, real support. From $200 USD.'}
+                ? 'Landing pages, sitios corporativos y tiendas online a medida. Código limpio, entregas puntuales, soporte real. Desde $150 USD.'
+                : 'Custom landing pages, corporate sites, and online stores. Clean code, on-time delivery, real support. From $150 USD.'}
             </p>
 
             <div className="flex flex-col sm:flex-row items-center gap-4 mb-10">

@@ -29,8 +29,8 @@ export function Portfolio() {
   const { ref, isVisible } = useScrollAnimation({ triggerOnce: true });
 
   const filteredProjects = activeCategory === 'all'
-    ? projects
-    : projects.filter((p) => p.category === activeCategory);
+  ? projects
+  : projects.filter((p) => p.category.includes(activeCategory as (typeof projects)[0]['category'][number]));
 
   const containerVariants: Variants = {
     hidden: { opacity: 0 },
@@ -47,6 +47,22 @@ export function Portfolio() {
       y: 0,
       transition: { duration: 0.5, ease: "easeOut" },
     },
+  };
+
+  const categoryLabels: Record<(typeof projects)[0]['category'][number], string> = {
+    ecommerce: 'E-commerce',
+    webapp: 'Aplicación Web',
+    landing: 'Landing Page',
+    api: 'API',
+    automation: 'Automatización',
+  };
+  
+  const categoryLabelsEn: Record<(typeof projects)[0]['category'][number], string> = {
+    ecommerce: 'E-commerce',
+    webapp: 'Web App',
+    landing: 'Landing Page',
+    api: 'API',
+    automation: 'Automation',
   };
 
   const openModal = (project: typeof projects[0]) => {
@@ -244,22 +260,18 @@ export function Portfolio() {
                 <div className="aspect-video relative overflow-hidden">
                   <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/10 to-cyan-500/10" aria-hidden="true" />
                   <div className="absolute inset-0 flex items-center justify-center bg-slate-900/50">
-                    <div className="text-center p-8">
-                      <div className="w-20 h-20 mx-auto mb-4 rounded-xl bg-gradient-to-br from-indigo-600 to-cyan-500 flex items-center justify-center">
-                        <Maximize2 className="w-10 h-10 text-white" aria-hidden="true" />
-                      </div>
-                      <p className="text-slate-400 dark:text-slate-500">
-                        {locale === 'es' ? 'Imagen del proyecto' : 'Project image'}
-                      </p>
-                    </div>
+                    <img src={selectedProject.image} alt={selectedProject.title} className="text-center p-8" />
+                    <Maximize2 className="w-10 h-10 text-white" aria-hidden="true" />
                   </div>
                 </div>
 
                 <div className="p-6 lg:p-8">
                   <div className="flex items-center gap-2 mb-4">
-                    <Badge variant="outline" size="sm">
-                      {selectedProject.category}
-                    </Badge>
+                  <Badge variant="outline" size="sm">
+                    {selectedProject.category
+                      .map((cat) => (locale === 'es' ? categoryLabels[cat] : categoryLabelsEn[cat]))
+                      .join(', ')}
+                  </Badge>
                     <span className="text-sm text-slate-500 dark:text-slate-400">{selectedProject.year}</span>
                     <Badge variant={selectedProject.featured ? 'primary' : 'outline'} size="sm">
                       {locale === 'es' ? 'Destacado' : 'Featured'}

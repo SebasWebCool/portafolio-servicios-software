@@ -11,8 +11,8 @@ export const faqItems: FAQItem[] = [
     id: 'cost',
     question: '¿Cuánto cuesta un proyecto?',
     questionEn: 'How much does a project cost?',
-    answer: 'Mis paquetes inician en $200 USD para una Landing Page, $400 USD para un Sitio Corporativo (el más popular), y $700 USD para una Tienda Online. Los sistemas a medida se cotizan según alcance. Todos los precios son en USD. Pago 50% al inicio y 50% contra entrega.',
-    answerEn: 'My packages start at $200 USD for a Landing Page, $400 USD for a Corporate Website (most popular), and $700 USD for an Online Store. Custom systems are quoted based on scope. All prices in USD. Payment: 50% upfront, 50% on delivery.',
+    answer: 'Mis paquetes inician en $150 USD para una Landing Page, $3500 USD para un Sitio Corporativo (el más popular), y $650 USD para una Tienda Online. Los sistemas a medida se cotizan según alcance. Todos los precios son en USD. Pago 50% al inicio y 50% contra entrega.',
+    answerEn: 'My packages start at $150 USD for a Landing Page, $350 USD for a Corporate Website (most popular), and $650 USD for an Online Store. Custom systems are quoted based on scope. All prices in USD. Payment: 50% upfront, 50% on delivery.',
   },
   {
     id: 'timeline',
@@ -39,8 +39,8 @@ export const faqItems: FAQItem[] = [
     id: 'maintenance',
     question: '¿Incluye mantenimiento?',
     questionEn: 'Is maintenance included?',
-    answer: 'Todos los proyectos incluyen 30 días de soporte post-lanzamiento gratis (corrección de bugs, dudas de uso). Después, ofrezco planes de mantenimiento desde $40 USD/mes: actualizaciones de seguridad, backups, monitoreo uptime, cambios menores de contenido, y soporte prioritario por WhatsApp/email.',
-    answerEn: 'All projects include 30 days of free post-launch support (bug fixes, usage questions). After that, maintenance plans from $40 USD/month: security updates, backups, uptime monitoring, minor content changes, and priority WhatsApp/email support.',
+    answer: 'Todos los proyectos incluyen 30 días de soporte post-lanzamiento gratis (corrección de bugs, dudas de uso). Después, ofrezco planes de mantenimiento desde $35 USD/mes: actualizaciones de seguridad, backups, monitoreo uptime, cambios menores de contenido, y soporte prioritario por WhatsApp/email.',
+    answerEn: 'All projects include 30 days of free post-launch support (bug fixes, usage questions). After that, maintenance plans from $35 USD/month: security updates, backups, uptime monitoring, minor content changes, and priority WhatsApp/email support.',
   },
   {
     id: 'self-update',
@@ -53,8 +53,8 @@ export const faqItems: FAQItem[] = [
     id: 'international',
     question: '¿Trabajas con clientes fuera de Venezuela?',
     questionEn: 'Do you work with clients outside Venezuela?',
-    answer: 'Sí, 100% remoto. He trabajado con clientes en España, EE. UU., Colombia, México, Argentina y Chile. La comunicación es por WhatsApp, email, Zoom/Meet. Horarios flexibles (GMT-4). Contrato digital y facturación internacional. El huso horario de Venezuela (GMT-4) coincide bien con Américas y tiene solape con Europa en mañanas.',
-    answerEn: 'Yes, 100% remote. I\'ve worked with clients in Spain, USA, Colombia, Mexico, Argentina, and Chile. Communication via WhatsApp, email, Zoom/Meet. Flexible hours (GMT-4). Digital contract and international invoicing. Venezuela timezone (GMT-4) aligns well with Americas and overlaps with Europe mornings.',
+    answer: 'Sí, 100% remoto. He trabajado con clientes en Alemania, EE. UU., Colombia, México, Argentina. La comunicación es por WhatsApp, email, Zoom/Meet. Horarios flexibles (GMT-4). Contrato digital y facturación internacional. El huso horario de Venezuela (GMT-4) coincide bien con Américas y tiene solape con Europa en mañanas.',
+    answerEn: 'Yes, 100% remote. I\'ve worked with clients in Germany, USA, Colombia, Mexico, Argentina. Communication via WhatsApp, email, Zoom/Meet. Flexible hours (GMT-4). Digital contract and international invoicing. Venezuela timezone (GMT-4) aligns well with Americas and overlaps with Europe mornings.',
   },
   {
     id: 'tech-stack',

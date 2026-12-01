@@ -22,8 +22,8 @@ export const packages: Package[] = [
     nameEn: 'Landing Page',
     description: '1 página de alto impacto, diseño responsive, formulario + botón WhatsApp, SEO base, entrega 5–7 días.',
     descriptionEn: '1 high-impact page, responsive design, form + WhatsApp button, basic SEO, delivery in 5–7 days.',
-    price: 'desde $200 USD',
-    priceEn: 'from $200 USD',
+    price: 'desde $150 USD',
+    priceEn: 'from $150 USD',
     features: [
       'Diseño 100% a medida y responsive',
       'Formulario de contacto funcional',
@@ -56,8 +56,8 @@ export const packages: Package[] = [
     nameEn: 'Corporate Website',
     description: 'Hasta 6 secciones/páginas, diseño a medida, blog o catálogo básico, SEO base, integración WhatsApp, entrega 2–3 semanas.',
     descriptionEn: 'Up to 6 sections/pages, custom design, basic blog or catalog, basic SEO, WhatsApp integration, delivery in 2–3 weeks.',
-    price: 'desde $400 USD',
-    priceEn: 'from $400 USD',
+    price: 'desde $350 USD',
+    priceEn: 'from $350 USD',
     features: [
       'Hasta 6 páginas/secciones únicas',
       'Diseño completamente personalizado',
@@ -94,8 +94,8 @@ export const packages: Package[] = [
     nameEn: 'Online Store',
     description: 'Catálogo de productos, carrito de compras, pasarelas de pago (Stripe, PayPal, MercadoPago, cripto), gestión básica de inventario, entrega 4–6 semanas.',
     descriptionEn: 'Product catalog, shopping cart, payment gateways (Stripe, PayPal, MercadoPago, crypto), basic inventory management, delivery in 4–6 weeks.',
-    price: 'desde $700 USD',
-    priceEn: 'from $700 USD',
+    price: 'desde $650 USD',
+    priceEn: 'from $650 USD',
     features: [
       'Catálogo de productos ilimitado',
       'Carrito y checkout completo',
@@ -176,14 +176,14 @@ export const packages: Package[] = [
 
 export const additionalServices = {
   es: {
-    maintenance: 'Mantenimiento mensual desde $40 USD',
-    integrations: 'Integraciones de pago desde $150 USD',
+    maintenance: 'Mantenimiento mensual desde $30 USD',
+    integrations: 'Integraciones de pago desde $130 USD',
     paymentTerms: 'Precios en USD. Pago 50% anticipo / 50% contra entrega.',
     paymentMethods: 'Acepto Zelle, USDT, PayPal o bolívares a tasa BCV.',
   },
   en: {
-    maintenance: 'Monthly maintenance from $40 USD',
-    integrations: 'Payment integrations from $150 USD',
+    maintenance: 'Monthly maintenance from $30 USD',
+    integrations: 'Payment integrations from $130 USD',
     paymentTerms: 'Prices in USD. 50% upfront / 50% on delivery.',
     paymentMethods: 'I accept Zelle, USDT, PayPal, or bolivars at BCV rate.',
   },
