@@ -22,7 +22,8 @@ export function Header() {
   const { locale, setLocale, localeNames, localeFlags, availableLocales } = useLocale();
   const pathname = usePathname();
   const activeSection = useScrollSpy(navItems.map((item) => item.href.replace('#', '')));
-
+  const [pendingHref, setPendingHref] = useState<string | null>(null);
+  
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 20);
@@ -38,16 +39,25 @@ export function Header() {
   const handleNavClick = (href: string, e?: React.MouseEvent<HTMLAnchorElement>) => {
     if (href.startsWith('#')) {
       e?.preventDefault();
-      const id = href.replace('#', '');
-      const element = document.getElementById(id);
-      if (element) {
-        const headerOffset = 80;
-        const elementPosition = element.getBoundingClientRect().top;
-        const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
-        window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+      if (isMobileMenuOpen) {
+        
+        setPendingHref(href);
+        setIsMobileMenuOpen(false);
+        return;
       }
+      scrollToSection(href);
     }
-    setIsMobileMenuOpen(false);
+  };
+
+  const scrollToSection = (href: string) => {
+    const id = href.replace('#', '');
+    const element = document.getElementById(id);
+    if (element) {
+      const headerOffset = 80;
+      const elementPosition = element.getBoundingClientRect().top;
+      const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+      window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+    }
   };
 
   const NavLink = ({ href, children, isActive, onClick }: { href: string; children: React.ReactNode; isActive: boolean; onClick: (e: React.MouseEvent<HTMLAnchorElement>) => void }) => (
@@ -210,7 +220,12 @@ export function Header() {
           </div>
         </div>
 
-        <AnimatePresence>
+        <AnimatePresence onExitComplete={() => {
+            if (pendingHref) {
+              scrollToSection(pendingHref);
+              setPendingHref(null);
+            }
+          }}>
           {isMobileMenuOpen && (
             <motion.div
               id="mobile-menu"
